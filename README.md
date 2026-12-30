@@ -4,6 +4,8 @@
 
 Show Claude Code the window you are looking at. Tap both Shift keys, and the frontmost Mac window is attached to your next message, inspired by [Appshots in Codex](https://developers.openai.com/codex/appshots).
 
+**[Watch the 24-second trailer](https://github.com/Fmacmak/claude-appshot/releases/download/v0.2.0/appshot-trailer.mp4)** (MP4, with sound)
+
 An app shot is more than a screenshot. It carries:
 
 - **An image** of the window.
