@@ -1,0 +1,11 @@
+{
+  "name": "claude-appshot",
+  "owner": { "name": "Fmacmak" },
+  "plugins": [
+    {
+      "name": "appshot",
+      "source": "./",
+      "description": "Send the frontmost Mac window to Claude Code with a hotkey"
+    }
+  ]
+}

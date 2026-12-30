@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-label="App Shot">
+  <rect width="1024" height="1024" rx="228" fill="#262522"/>
+  <g fill="none" stroke="#F5F0E4" stroke-width="54" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M190 344V250a60 60 0 0 1 60-60h94"/>
+    <path d="M680 190h94a60 60 0 0 1 60 60v94"/>
+    <path d="M834 680v94a60 60 0 0 1-60 60h-94"/>
+    <path d="M344 834h-94a60 60 0 0 1-60-60v-94"/>
+  </g>
+  <g fill="#D97757" stroke="#D97757" stroke-width="28" stroke-linejoin="round">
+    <path d="M374 356l106 134h-54v170H322V490h-54z"/>
+    <path d="M650 356l106 134h-54v170H598V490h-54z"/>
+  </g>
+</svg>

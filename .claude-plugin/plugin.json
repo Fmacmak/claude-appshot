@@ -1,0 +1,10 @@
+{
+  "name": "appshot",
+  "version": "0.2.0",
+  "description": "Tap both Shift keys to send the frontmost Mac window to Claude Code: a screenshot plus an outline of its interface",
+  "author": { "name": "Fmacmak" },
+  "repository": "https://github.com/Fmacmak/claude-appshot",
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
+  "types": "./types/index.d.ts"
+}
